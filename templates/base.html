@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}The Packet Journal - Network Engineering Insights{% endblock %}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <!-- Network Background Animation -->
+    <canvas id="network-canvas" class="network-background"></canvas>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-background-animation"></div>
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-text" id="typewriter-text"></div>
+                <div class="cursor" id="typewriter-cursor">|</div>
+            </div>
+            <div class="loading-progress" id="loading-progress" style="opacity: 0; visibility: hidden;">
+                <div class="progress-bar"></div>
+                <div class="progress-text">Loading portfolio...</div>
+                <div class="initializing-text">initializing and checking connection<span class="dots">...</span></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Website Content -->
+    <div id="main-content" class="main-content">
+        <!-- Navigation Header -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="{{ url_for('index') }}" class="nav-logo-link">
+                        <img src="{{ url_for('static', filename='images/new-logo.jpg') }}" alt="The Packet Journal" class="nav-logo">
+                    </a>
+                    <a href="{{ url_for('index') }}" class="nav-brand-text">
+                        <strong>TPJ</strong>
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <a href="{{ url_for('index') }}" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="{{ url_for('blog') }}" class="nav-link">
+                        <i class="fas fa-book"></i>
+                        <span>Blog</span>
+                    </a>
+                    <button class="theme-toggle" id="theme-toggle" title="Toggle theme">
+                        <i class="fas fa-sun" id="theme-icon"></i>
+                    </button>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Main Content -->
+        <main class="portfolio-content">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    {% block scripts %}{% endblock %}
+</body>
+</html>

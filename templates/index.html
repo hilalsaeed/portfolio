@@ -1,0 +1,346 @@
+{% extends "base.html" %}
+
+{% block title %}The Packet Journal - Network Engineering Insights{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="home" class="hero section">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Hilal Saeed</h1>
+            <p class="subtitle">Network Professional & Engineer</p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('blog') }}" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Read blogs
+                </a>
+            </div>
+            
+            <!-- Scroll Down Arrow -->
+            <div class="scroll-down-arrow" onclick="scrollToSection('#about')">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="section alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Network Professional</p>
+            <div class="section-description">
+                <p>Hi, I'm Hilal Saeed. Welcome to my professional portfolio! I am a Network Professional with over 5 years of experience in enterprise and service provider environments.</p>
+                
+                <p>I specialize in routing (OSPF and BGP), switching, MPLS, L2VPN (Carrier Ethernet), and transport technologies (DWDM/OTN). My expertise extends to delivering TAC support, managing LAN/MAN/WAN infrastructure, and collaborating with customers to troubleshoot, provision, and optimize networks.</p>
+                
+                <p>Throughout my career, I have gained extensive experience in deploying DWDM/OTN services, Carrier Ethernet solutions, and leveraging Python scripts to resolve issues and implement fixes, significantly improving operational efficiency. I have worked with leading technology companies including HCLTech, Infosys Limited, and Capgemini Engineering.</p>
+                
+                <p>I have been recognized with multiple awards, including Best Engineer and KCS Champ, for driving operational excellence, mentoring teams, and ensuring high network availability. My experience spans enterprise customers and service providers.</p>
+                
+                <p>Thank you for taking the time to learn about my professional journey. I look forward to connecting and discussing how my network engineering expertise can contribute to your organization's success.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section skills-showcase">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Core Competencies</p>
+        </div>
+        
+        <div class="skills-cards-grid">
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3 class="skill-card-title">Routing & Switching</h3>
+                <p class="skill-card-description">
+                    OSPF, BGP, MPLS, STP, HSRP/VRRP, VLANs, EtherChannel configuration and troubleshooting
+                </p>
+            </div>
+            
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-sitemap"></i>
+                </div>
+                <h3 class="skill-card-title">Transport Technologies</h3>
+                <p class="skill-card-description">
+                    DWDM, OTN, Carrier Ethernet, 802.1ad (Q-in-Q), 802.1ah (PBB), 802.1Qay (PBB-TE)
+                </p>
+            </div>
+            
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="skill-card-title">VPN Solutions</h3>
+                <p class="skill-card-description">
+                    L2VPN (Carrier Ethernet), 802.1ag (CFM), G.8032, G.8031 deployment and management
+                </p>
+            </div>
+            
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 class="skill-card-title">TAC Support</h3>
+                <p class="skill-card-description">
+                    Technical Assistance Center support for enterprise and service provider customers
+                </p>
+            </div>
+            
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="skill-card-title">Python Scripting</h3>
+                <p class="skill-card-description">
+                    Automation scripts for issue resolution, bug fixes, and network optimization
+                </p>
+            </div>
+            
+            <div class="skill-category-card">
+                <div class="skill-card-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="skill-card-title">Network Monitoring</h3>
+                <p class="skill-card-description">
+                    SNMP, RFC testing, RCA reporting, RMA handling, and performance optimization
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Professional Experience</h2>
+            <p class="section-subtitle">Career Journey</p>
+        </div>
+        
+        <div class="timeline">
+            <div class="experience-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Technical Specialist - HCLTech</h3>
+                    <span class="timeline-date">July 2025 - Present</span>
+                    <p class="timeline-description">
+                        Senior Network Engineer managing Microsoft's lab networks, configuring routers/switches, 
+                        and delivering escalation support for large-scale customers.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Senior Associate Consultant - Infosys Limited</h3>
+                    <span class="timeline-date">September 2024 - July 2025</span>
+                    <p class="timeline-description">
+                        Networks Engineer for European client managing LAN/WAN infrastructure, 
+                        Azure ExpressRoute, and delivering troubleshooting while maintaining SLA.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Associate Engineer - Capgemini Engineering</h3>
+                    <span class="timeline-date">March 2021 - September 2024</span>
+                    <p class="timeline-description">
+                        TAC support for enterprise/service providers, DWDM/OTN/Carrier Ethernet deployment, 
+                        RCA preparation, and Knowledge Base coaching.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Trainee Network Engineer</h3>
+                    <span class="timeline-date">2019 - 2021</span>
+                    <p class="timeline-description">
+                        Foundation training in network engineering principles, hands-on experience with 
+                        routing and switching technologies, network troubleshooting, and protocol fundamentals.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section education-showcase">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">Academic Background</p>
+        </div>
+        
+        <div class="education-card-container">
+            <div class="education-card">
+                <div class="education-content">
+                    <div class="education-icon-container">
+                        <div class="education-icon-gradient">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="education-details">
+                        <h3 class="education-degree">Bachelor of Technology in Information Technology</h3>
+                        <p class="education-university">Graphic Era University, Dehradun</p>
+                        <div class="education-badges">
+                            <div class="education-badge education-years">2014 - 2018</div>
+                            <div class="education-badge education-cgpa">CGPA: 7.15</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Certifications Section -->
+<section id="certifications" class="section alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Professional Certifications</h2>
+            <p class="section-subtitle">Industry Credentials</p>
+        </div>
+        
+        <div class="grid grid-3">
+            <div class="certification-card">
+                <div class="cert-icon cert-icon-ciena">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3 class="cert-title">CIENA Carrier Ethernet Associate</h3>
+                <p class="cert-issuer">CIENA</p>
+            </div>
+            
+            <div class="certification-card">
+                <div class="cert-icon cert-icon-microsoft">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="cert-title">Microsoft Technology Associate (MTA)</h3>
+                <p class="cert-issuer">Microsoft</p>
+            </div>
+            
+            <div class="certification-card">
+                <div class="cert-icon cert-icon-python">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3 class="cert-title">Python Training Certificate</h3>
+                <p class="cert-issuer">IIT Bombay (Spoken-Tutorials.org)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Achievements Section -->
+<section id="achievements" class="section achievements-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Professional Recognition</h2>
+            <p class="section-subtitle">Awards & Achievements</p>
+        </div>
+        
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-icon achievement-icon-spot">
+                    <i class="fas fa-ribbon"></i>
+                </div>
+                <h3 class="achievement-title">SPOT Award Recognition</h3>
+                <p class="achievement-description">
+                    Nominated by managers and TL for closing most tickets and handle escalations and support team members
+                </p>
+            </div>
+            
+            <div class="achievement-card">
+                <div class="achievement-icon achievement-icon-engineer">
+                    <i class="fas fa-ribbon"></i>
+                </div>
+                <h3 class="achievement-title">Best Engineer Award</h3>
+                <p class="achievement-description">
+                    Recognition for operational excellence and team mentoring
+                </p>
+            </div>
+            
+            <div class="achievement-card">
+                <div class="achievement-icon achievement-icon-kcs">
+                    <i class="fas fa-ribbon"></i>
+                </div>
+                <h3 class="achievement-title">KCS Champion</h3>
+                <p class="achievement-description">
+                    Knowledge sharing excellence and database contributions
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's Connect</p>
+            <p class="section-description">
+                Ready to discuss networking solutions or explore collaboration opportunities? 
+                I'd love to hear from you.
+            </p>
+        </div>
+        
+        <div class="contact-form">
+            <form id="contact-form">
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" class="form-control" placeholder="Your message here..." rows="5" required></textarea>
+                </div>
+                
+                <div style="text-align: center;">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+        
+        <div class="contact-icons" style="text-align: center; margin-top: 3rem; display: flex; justify-content: center; gap: 2rem;">
+            <a href="mailto:hilalsaeed01@gmail.com" class="contact-icon-link" title="Email me">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/hilalsaeed" class="contact-icon-link" title="LinkedIn Profile" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
