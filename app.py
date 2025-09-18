@@ -1,6 +1,7 @@
 import os
 import logging
 from flask import Flask
+from flask_mail import Mail
 
 # Set up logging
 logging.basicConfig(level=logging.DEBUG)
@@ -9,8 +10,9 @@ logging.basicConfig(level=logging.DEBUG)
 app = Flask(__name__)
 app.secret_key = os.environ.get("SESSION_SECRET", "dev-secret-key-change-in-production")
 
-# Import routes after app creation to avoid circular imports
-from routes import *
+# Load mail config
+app.config.from_pyfile("config.py")
+mail = Mail(app)
 
-if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=True)
+# Import routes after app and mail are ready
+from routes import *

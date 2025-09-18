@@ -1,5 +1,6 @@
-from flask import render_template, request, jsonify, session, redirect
-from app import app
+from flask import render_template, request, jsonify, session, redirect, url_for, flash
+from flask_mail import Message
+from app import app, mail
 from datetime import datetime
 
 @app.route('/')
@@ -580,23 +581,39 @@ def blog_search():
 
 @app.route('/api/contact', methods=['POST'])
 def contact():
-    """Handle contact form submission"""
+    app.logger.info("✅ Contact route was triggered")
     try:
         name = request.form.get('name')
         email = request.form.get('email')
         message = request.form.get('message')
-        
-        # In a real application, you would send an email or save to database
-        # For now, we'll just return a success response
-        app.logger.info(f"Contact form submission from {name} ({email}): {message}")
-        
+
+        app.logger.info(f"Form data received - Name: {name}, Email: {email}, Message: {message}")
+        app.logger.info(f"Using Gmail username: {app.config.get('MAIL_USERNAME')}")
+
+        # Build email
+        msg = Message(
+            subject=f"New Contact Form Submission from {name}",
+            recipients=["hilalsaeed01@gmail.com"],  # your inbox
+            body=f"""
+You got a new message from your portfolio site:
+
+Name: {name}
+Email: {email}
+Message:
+{message}
+"""
+        )
+
+        mail.send(msg)
+        app.logger.info(f"Email sent successfully from {name} ({email})")
+
         return jsonify({
             'status': 'success',
-            'message': 'Thank you for your message! I will get back to you soon.'
+            'message': '✅ Your message has been sent successfully!'
         })
     except Exception as e:
-        app.logger.error(f"Error processing contact form: {str(e)}")
+        app.logger.error(f"Error sending contact form email: {str(e)}")
         return jsonify({
             'status': 'error',
-            'message': 'Sorry, there was an error sending your message. Please try again.'
+            'message': '❌ Sorry, there was an error sending your message. Please try again.'
         }), 500
